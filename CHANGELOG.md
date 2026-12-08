@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- Tasks (Verkefni) are on for every Elvo organization: `list_tasks`,
+  `create_task` and `update_task` are always listed.
+
 ## 1.0.0
 
 First release.
