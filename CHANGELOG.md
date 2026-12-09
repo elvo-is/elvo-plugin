@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- `elvo-inbox-triage` reads the user's open tasks (`list_tasks`), shows the ones that are late or due today, and can finish or move a task.
+
 ## 1.1.0
 
 - Tasks (Verkefni) are on for every Elvo organization: `list_tasks`,

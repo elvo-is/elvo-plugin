@@ -78,7 +78,7 @@ Keep it, or remove it first. Both point at the same address, so you get one set 
 | Skill | What it does | Try |
 | --- | --- | --- |
 | `elvo` | Ground rules for all work in Elvo: statuses, drafts versus notes versus sending, untrusted customer text, when to ask first | "Taktu saman mál #1234 og settu það á mig." |
-| `elvo-inbox-triage` | What waits on you or your team, grouped by urgency, with a proposed order | "Hvað bíður mín og á hverju á ég að byrja?" |
+| `elvo-inbox-triage` | What waits on you or your team, grouped by urgency, with a proposed order. Includes your tasks (Verkefni) that are late or due today | "Hvað bíður mín og á hverju á ég að byrja?" |
 | `elvo-draft-replies` | Reply drafts for one conversation or a set, with facts from your connected systems and your team's own wording. Never sends. | "Draft replies for my three oldest open conversations." |
 | `elvo-weekly-report` | The performance report in plain words, with three observations and three suggested actions | "Hvernig gekk hjá okkur í síðustu viku?" |
 | `elvo-knowledge-gaps` | What Elvo's AI could not answer, and the fix for each gap | "What can the AI not answer, and what should we write?" |

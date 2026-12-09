@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "elvo",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Work your Elvo customer support inbox from a conversation: see what waits on you, draft replies with facts from your own systems, read team performance, close knowledge gaps and keep the help center current. Drafts by default; nothing is sent to a customer unless you ask.",
   "author": {
     "name": "Elvo lausnir ehf.",
